@@ -1,0 +1,16 @@
+[
+  {
+    "id": "p1",
+    "title": "Proyecto 1 - Análisis",
+    "file": "/assets/docs/proyecto-1.pdf",
+    "type": "pdf",
+    "thumb": "/assets/docs/thumbs/proyecto-1.png"
+  },
+  {
+    "id": "p2",
+    "title": "Carta de presentación",
+    "file": "/assets/docs/carta-de-presentacion.docx",
+    "type": "docx",
+    "thumb": "/assets/docs/thumbs/docx-icon.png"
+  }
+]
